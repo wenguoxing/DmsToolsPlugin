@@ -5,7 +5,8 @@ import com.intellij.openapi.ui.Messages;
 import com.intellij.openapi.util.IconLoader;
 import com.intellij.ui.AnActionButton;
 import com.intellij.ui.components.JBList;
-import org.apache.commons.lang.StringUtils;
+
+import org.apache.commons.lang3.StringUtils;
 import org.jetbrains.annotations.NotNull;
 
 import javax.swing.*;
@@ -21,7 +22,7 @@ public class ExtraButtonAction extends AnActionButton {
     private DefaultListModel<Integer> model;
 
     public ExtraButtonAction(DefaultListModel<Integer> model,JBList list) {
-        super("Extra", IconLoader.getIcon("/icons/edit.svg"));
+        super("Extra", IconLoader.getIcon("/icons/edit.svg", ExtraButtonAction.class));
         this.model = model;
         this.list = list;
     }

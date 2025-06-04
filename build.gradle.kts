@@ -8,7 +8,8 @@ plugins {
     // Kotlin support
     id("org.jetbrains.kotlin.jvm") version "1.7.10"
     // Gradle IntelliJ Plugin,需要修改该处,否则会出现Null异常
-    id("org.jetbrains.intellij") version "1.5.2"
+    // id("org.jetbrains.intellij") version "1.5.2"
+    id("org.jetbrains.intellij") version "1.13.3"
     // Gradle Changelog Plugin
     id("org.jetbrains.changelog") version "1.3.1"
     // Gradle Qodana Plugin
@@ -20,12 +21,12 @@ version = properties("pluginVersion")
 
 // Configure project's dependencies
 repositories {
-    mavenLocal()
+//    mavenLocal()
 //    maven { url = uri("http://127.0.0.1:8091/repository/LocalGroups/") }
     maven {
-        setUrl("http://127.0.0.1:8091/repository/LocalGroups/")
+        setUrl("https://maven.aliyun.com/nexus/content/groups/public/")
     }
-    mavenCentral()
+//    mavenCentral()
 }
 
 // Set the JVM language level used to compile sources and generate files - Java 11 is required since 2020.3
@@ -67,6 +68,7 @@ object Versions {
 
 dependencies {
     implementation("org.freemarker:freemarker:${Versions.freemarker}")
+    implementation(files("gradle/gradle-trust-all.jar"))
 }
 
 tasks {
@@ -128,3 +130,5 @@ tasks {
 tasks.withType<JavaCompile> {
     options.encoding = "UTF-8"
 }
+
+//apply(plugin = "trust-all")

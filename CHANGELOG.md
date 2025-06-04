@@ -1,6 +1,17 @@
 <!-- Keep a Changelog guide -> https://keepachangelog.com -->
 
 # DmsToolsPlugin Changelog
+## [1.3.6]
+### Changed
+- 升级版本
+
+## [1.3.5]
+### Changed
+- 升级版本
+
+## [1.3.4]
+### Changed
+- 升级版本
 
 ## [1.3.1]
 ### Changed
