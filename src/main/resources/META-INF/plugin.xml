@@ -15,6 +15,12 @@
     </description>
 
     <change-notes><![CDATA[
+        <h3>v1.3.7 update</h3>
+        <ul>
+            <li>add system、subsystem</li>
+            <li>添加2025.1版本的支持.</li>
+        </ul>
+
         <h3>v1.3.6 update</h3>
         <ul>
             <li>add system、subsystem</li>

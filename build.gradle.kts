@@ -9,6 +9,7 @@ plugins {
     id("org.jetbrains.kotlin.jvm") version "1.7.10"
     // Gradle IntelliJ Plugin,需要修改该处,否则会出现Null异常
     // id("org.jetbrains.intellij") version "1.5.2"
+    // id("org.jetbrains.intellij") version "1.16.1"
     id("org.jetbrains.intellij") version "1.13.3"
     // Gradle Changelog Plugin
     id("org.jetbrains.changelog") version "1.3.1"
@@ -23,17 +24,17 @@ version = properties("pluginVersion")
 repositories {
 //    mavenLocal()
 //    maven { url = uri("http://127.0.0.1:8091/repository/LocalGroups/") }
-    maven {
-        setUrl("https://maven.aliyun.com/nexus/content/groups/public/")
-    }
-//    mavenCentral()
+//    maven {
+//        setUrl("https://maven.aliyun.com/nexus/content/groups/public/")
+//    }
+    mavenCentral()
 }
 
 // Set the JVM language level used to compile sources and generate files - Java 11 is required since 2020.3
 // 这儿的版本必须与Project,module中的版本保持一致
 kotlin {
     jvmToolchain {
-        languageVersion.set(JavaLanguageVersion.of(11))
+        languageVersion.set(JavaLanguageVersion.of(17))
     }
 }
 
