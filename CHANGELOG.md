@@ -1,6 +1,12 @@
 <!-- Keep a Changelog guide -> https://keepachangelog.com -->
 
 # DmsToolsPlugin Changelog
+## [1.3.8]
+### Changed
+- 升级版本
+- Change since/until build to `243-254.*` (2024.3 - 2025.4)
+- 
+- 
 ## [1.3.7]
 ### Changed
 - 升级版本
